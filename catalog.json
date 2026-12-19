@@ -1,0 +1,52 @@
+{
+  "project-orchestrator": {
+    "en": "Coordinate work across agents. Run `setup project-orchestrator` for six optional roles.",
+    "ru": "Координация агентов. Для установки шести ролей выполните `setup project-orchestrator`.",
+    "revision": "a1cc35e894ac803566a9a0b1dff61ac3007651c0"
+  },
+  "yandex-seo": {
+    "en": "Analyze exports offline or connect your own Yandex account. Local Browser is optional.",
+    "ru": "Анализ выгрузок без подключения или работа с вашим аккаунтом Яндекса. Local Browser по желанию.",
+    "revision": "4d0de9744180740f4455ca23213b4b38e6e2d42d"
+  },
+  "article-writer": {
+    "en": "Write and review English and Russian articles. Humanizer is included.",
+    "ru": "Подготовка и редактура статей на двух языках. Humanizer уже внутри.",
+    "revision": "3373720b411085248e08ab133b7eb295d5ace104"
+  },
+  "blog-editor": {
+    "en": "Start with a local draft. Connect your own CMS only when needed.",
+    "ru": "Начните с локального черновика. Подключайте свою CMS по необходимости.",
+    "revision": "2c69ee3c9d7ccb8fc33ef1df4936eb34b13897c4"
+  },
+  "local-browser": {
+    "en": "Windows, Chrome and PowerShell 7. Run `setup local-browser work` to register an isolated profile.",
+    "ru": "Windows, Chrome и PowerShell 7. Команда `setup local-browser work` регистрирует отдельный профиль.",
+    "revision": "fb22cc0f1080b42b5cd4775efe2764b07c5c85e6"
+  },
+  "image-compression": {
+    "en": "Run `setup image-compression` or compress once. Windows x64 downloads tools. Linux/macOS require Python 3.10+ and venv for Pillow.",
+    "ru": "Выполните `setup image-compression` или запустите первое сжатие. Windows x64 загрузит инструменты. На Linux/macOS для Pillow нужны Python 3.10+ и venv.",
+    "revision": "4ef8025ada9449b01d4d6dffcb1e5e0483aa8d2c"
+  },
+  "codex-notify": {
+    "en": "Run `setup codex-notify`, then fill in your own Telegram bot token and chat ID locally.",
+    "ru": "Выполните `setup codex-notify`, затем локально укажите токен своего Telegram-бота и ID чата.",
+    "revision": "b880f99eef222e00a8ded22b0db3e8e3a62ef820"
+  },
+  "ui-research": {
+    "en": "Compare interfaces using public sources or supplied screenshots.",
+    "ru": "Сравнение интерфейсов по открытым источникам или вашим скриншотам.",
+    "revision": "e934f87da3c9d5b576ccc7c078e522464160aee8"
+  },
+  "voice-director": {
+    "en": "Local speech production. Run `setup voice-director` with Python and select models before downloading.",
+    "ru": "Локальная озвучка. Для `setup voice-director` нужен Python. Выберите модели перед загрузкой.",
+    "revision": "86b6544205a5b70793b0b486ed8545360c89f408"
+  },
+  "charlotka-game-testing": {
+    "en": "Run `setup charlotka-game-testing` for the Python toolkit. Supply your emulator and game separately.",
+    "ru": "Запустите `setup charlotka-game-testing` для подготовки инструментов на Python. Эмулятор и игру предоставляете вы.",
+    "revision": "77ed2e1b213d3ae8a83f165c4b79187d45fc46f2"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "joewebkid-codex-skills",
+  "version": "1.0.0",
+  "private": true,
+  "bin": {
+    "joe-skills": "cli.cjs"
+  },
+  "files": [
+    "cli.cjs",
+    "catalog.json",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=22.16"
+  }
+}
