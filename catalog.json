@@ -48,5 +48,10 @@
     "en": "Run `setup charlotka-game-testing` for the Python toolkit. Supply your emulator and game separately.",
     "ru": "Запустите `setup charlotka-game-testing` для подготовки инструментов на Python. Эмулятор и игру предоставляете вы.",
     "revision": "77ed2e1b213d3ae8a83f165c4b79187d45fc46f2"
+  },
+  "shorts-studio": {
+    "en": "Run `setup shorts-studio` with Python 3.10+ for the local renderer. Local Browser and Voice Director are optional.",
+    "ru": "Выполните `setup shorts-studio` с Python 3.10+ для рендера. Local Browser и Voice Director по желанию.",
+    "revision": "462eb512ebbb20a9010a75cc375a4600deaa045a"
   }
 }

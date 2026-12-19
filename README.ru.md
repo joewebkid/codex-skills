@@ -1,6 +1,6 @@
 [English](README.md) · **Русский**
 
-# Десять скиллов для Codex
+# Одиннадцать скиллов для Codex
 
 Нужны Git, Node.js 22.16+ с npm, Codex CLI в PATH и интернет. Откройте терминал, выберите язык и номера скиллов. Для Яндекс SEO на Windows мастер предложит добавить Local Browser.
 
@@ -39,6 +39,7 @@ npx github:joewebkid/codex-skills setup local-browser work --ru
 | [UI Research](https://github.com/joewebkid/ui-research/blob/main/README.ru.md) | `ui-research` | Сравнение интерфейсов по открытым источникам или вашим скриншотам. |
 | [Voice Director](https://github.com/joewebkid/voice-director/blob/main/README.ru.md) | `voice-director` | Локальная озвучка. Для `setup voice-director` нужен Python. Выберите модели перед загрузкой. |
 | [Charlotka Game Testing](https://github.com/joewebkid/charlotka-game-testing/blob/main/README.ru.md) | `charlotka-game-testing` | Запустите `setup charlotka-game-testing` для подготовки инструментов на Python. Эмулятор и игру предоставляете вы. |
+| [Shorts Studio](https://github.com/joewebkid/shorts-studio/blob/main/README.ru.md) | `shorts-studio` | Выполните `setup shorts-studio` с Python 3.10+ для рендера. Local Browser и Voice Director по желанию. |
 
 ## Проверка, обновление и удаление
 

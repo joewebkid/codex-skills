@@ -1,6 +1,6 @@
 **English** · [Русский](README.ru.md)
 
-# Ten skills for Codex
+# Eleven skills for Codex
 
 Start with Git, Node.js 22.16+ with npm, Codex CLI on PATH and internet access. Choose a language and skill numbers in your terminal. Selecting Yandex SEO on Windows offers Local Browser as an optional companion.
 
@@ -39,6 +39,7 @@ Each new ID creates a separate profile. MCP registration is user-wide. Sign in t
 | [UI Research](https://github.com/joewebkid/ui-research) | `ui-research` | Compare interfaces using public sources or supplied screenshots. |
 | [Voice Director](https://github.com/joewebkid/voice-director) | `voice-director` | Local speech production. Run `setup voice-director` with Python and select models before downloading. |
 | [Charlotka Game Testing](https://github.com/joewebkid/charlotka-game-testing) | `charlotka-game-testing` | Run `setup charlotka-game-testing` for the Python toolkit. Supply your emulator and game separately. |
+| [Shorts Studio](https://github.com/joewebkid/shorts-studio) | `shorts-studio` | Run `setup shorts-studio` with Python 3.10+ for the local renderer. Local Browser and Voice Director are optional. |
 
 ## Check, update and remove
 

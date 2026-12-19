@@ -110,6 +110,7 @@ function setup(n,id){
     if(id&&!/^[a-z][a-z0-9_-]{0,47}$/.test(id))throw Error('Use a lowercase profile ID.');
     run('pwsh',['-NoProfile','-File',...(id?[file('scripts/connect.ps1'),'-Id',id,'-Register']:[file('scripts/profiles.ps1'),'list'])]);
   }
+  else if(n==='shorts-studio')run(win?'python':'python3',['-B','-X','utf8',file('scripts/setup.py')]);
   else if(n==='voice-director')run(win?'python':'python3',['-B','-X','utf8',file('install.py'),'--runtime-only']);
   else if(n==='charlotka-game-testing')run(win?'pwsh':'bash',win?['-NoProfile','-File',file('setup.ps1')]:[file('setup.sh')]);
   else if(n==='codex-notify')run(process.execPath,[file('scripts/notify.mjs'),'setup']);
@@ -140,8 +141,10 @@ async function wizard(){
     const choice=await ask(say('Numbers separated by commas, all, or Enter to cancel:','Номера через запятую, all или Enter для отмены:'));
     if(!choice)return [];
     const items=choice.split(/[, ]+/).map(s=>names[Number(s)-1]||s);
-    if(items.includes('yandex-seo')&&!items.includes('local-browser')&&process.platform==='win32'&&
+    if((items.includes('yandex-seo')||items.includes('shorts-studio'))&&!items.includes('all')&&!items.includes('local-browser')&&process.platform==='win32'&&
       await yes(say('Add Local Browser?','Добавить Local Browser?')))items.push('local-browser');
+    if(items.includes('shorts-studio')&&!items.includes('all')&&!items.includes('voice-director')&&
+      await yes(say('Add Voice Director for optional local speech?','Добавить Voice Director для локальной озвучки?')))items.push('voice-director');
     console.log(root);
     return await yes(say('Install selected skills?','Установить выбранные навыки?'))?items:[];
   }finally{rl.close();}
