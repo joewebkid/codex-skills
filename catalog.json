@@ -17,7 +17,7 @@
   "blog-editor": {
     "en": "Start with a local draft. Connect your own CMS only when needed.",
     "ru": "Начните с локального черновика. Подключайте свою CMS по необходимости.",
-    "revision": "2c69ee3c9d7ccb8fc33ef1df4936eb34b13897c4"
+    "revision": "50b5d400b2ce21625fef7efa82bb46c94a0d0431"
   },
   "local-browser": {
     "en": "Windows, Chrome and PowerShell 7. Run `setup local-browser work` to register an isolated profile.",
